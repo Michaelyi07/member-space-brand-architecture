@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "ticket": "S1-BRAND-012",
+    "master_brand": "会员空间平台",
+    "recommended_mode": "主品牌加描述性子名",
+    "note": "全部内容为虚构示意，不含客户名称与真实品牌；栏目名与模式名逐字沿用订单原文。",
+    "role_gloss": {"主品牌": "master_brand", "栏目": "section", "产品": "product"}
+  },
+  "modes": [
+    {
+      "mode": "单一主品牌",
+      "pros": [
+        "品牌资产集中：所有栏目共享同一品牌认知与信任背书",
+        "成本最低：无需为各栏目单独投入品牌建设",
+        "对外承诺单一：统一口径，会员认知简单一致"
+      ],
+      "cons": [
+        "栏目灵活性低：业务差异被品牌统一性掩盖",
+        "一损俱损：单一栏目受损会波及整体品牌",
+        "针对性弱：对不同会员群体难以做差异化表达"
+      ],
+      "applicable_conditions": [
+        "受众单一、群体构成同质",
+        "各业务线高度耦合、边界不清",
+        "品牌处于早期、尚未分化"
+      ]
+    },
+    {
+      "mode": "主品牌加描述性子名",
+      "pros": [
+        "品牌资产共享：栏目既挂靠主品牌信任，又有清晰的描述性子名",
+        "成本适中：无需独立子品牌的重复投入",
+        "层级清晰：主品牌—栏目—产品一条命名主线，便于跨工单统一集成"
+      ],
+      "cons": [
+        "需要强制命名规则：子名不治理易失控杂乱",
+        "边界需持续维护：子名与主品牌的表述边界要保持一致"
+      ],
+      "applicable_conditions": [
+        "单一主品牌下存在相关但差异化的多个栏目",
+        "栏目之间共享同一会员基础但服务形态不同",
+        "平台处于从单一业务向组合业务过渡期"
+      ]
+    },
+    {
+      "mode": "独立子品牌",
+      "pros": [
+        "风险隔离：子品牌独立运营，互不牵连",
+        "精准定位：面向细分人群可独立表达",
+        "定价自由：各子品牌可独立定价与商业化"
+      ],
+      "cons": [
+        "成本最高：每个子品牌需独立投入建设与推广",
+        "基础设施重复：认知、渠道、物料难以复用",
+        "资产不共享：主品牌积累无法为子品牌背书"
+      ],
+      "applicable_conditions": [
+        "各业务受众显著不同、几乎无重叠",
+        "业务组合成熟、体量大",
+        "需要独立核算损益（P&L）"
+      ]
+    }
+  ],
+  "nodes": [
+    {"node_id": "N1", "level": 1, "parent_id": null, "name": "会员空间平台", "role": "主品牌", "role_en": "master_brand", "naming_rule": "订单给定主品牌名，逐字沿用（英文 gloss：Membership Space Platform）", "relation_type": "root"},
+    {"node_id": "N2", "level": 2, "parent_id": "N1", "name": "资源大厅", "role": "栏目", "role_en": "section", "naming_rule": "平台名 + 栏目词根 → 会员空间平台·资源大厅（词根「资源大厅」逐字沿用订单给定名称；英文 gloss：Resource Hall）", "relation_type": "owned_by"},
+    {"node_id": "N3", "level": 2, "parent_id": "N1", "name": "活动", "role": "栏目", "role_en": "section", "naming_rule": "平台名 + 栏目词根 → 会员空间平台·活动（词根「活动」逐字沿用；英文 gloss：Events）", "relation_type": "owned_by"},
+    {"node_id": "N4", "level": 2, "parent_id": "N1", "name": "学院", "role": "栏目", "role_en": "section", "naming_rule": "平台名 + 栏目词根 → 会员空间平台·学院（与订单组合示例「平台名 + 学院」一致；英文 gloss：Academy）", "relation_type": "owned_by"},
+    {"node_id": "N5", "level": 2, "parent_id": "N1", "name": "创始人播客", "role": "栏目", "role_en": "section", "naming_rule": "平台名 + 栏目词根 → 会员空间平台·创始人播客（订单给定专名逐字沿用，不缩写；英文 gloss：Founder Podcast）", "relation_type": "owned_by"},
+    {"node_id": "N6", "level": 2, "parent_id": "N1", "name": "洽谈室", "role": "栏目", "role_en": "section", "naming_rule": "平台名 + 栏目词根 → 会员空间平台·洽谈室（词根「洽谈室」逐字沿用；英文 gloss：Meeting Rooms）", "relation_type": "owned_by"},
+    {"node_id": "N7", "level": 2, "parent_id": "N1", "name": "管家服务", "role": "栏目", "role_en": "section", "naming_rule": "平台名 + 栏目词根 → 会员空间平台·管家服务（词根「管家服务」逐字沿用；英文 gloss：Concierge Services）", "relation_type": "owned_by"},
+    {"node_id": "N8", "level": 3, "parent_id": "N4", "name": "学院课程库", "role": "产品", "role_en": "product", "naming_rule": "产品名包含父级栏目词根：学院课程库 ⊇「学院」", "relation_type": "sub_of"},
+    {"node_id": "N9", "level": 3, "parent_id": "N2", "name": "资源大厅匹配", "role": "产品", "role_en": "product", "naming_rule": "产品名包含父级栏目词根：资源大厅匹配 ⊇「资源大厅」", "relation_type": "sub_of"}
+  ]
+}
